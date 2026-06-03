@@ -27,7 +27,7 @@ function Onboarding() {
       const token = localStorage.getItem("token");
 
       await axios.post(
-  "http://localhost:5000/api/auth/payment",
+  "https://skillit-backend-q2x5.onrender.com/api/auth/payment",
   {},
   {
     headers: {

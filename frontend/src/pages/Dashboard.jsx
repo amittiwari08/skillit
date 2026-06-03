@@ -15,7 +15,7 @@ function Dashboard() {
       const token = localStorage.getItem("token");
 
       const res = await axios.get(
-        "http://localhost:5000/api/auth/dashboard",
+        "https://skillit-backend-q2x5.onrender.com/api/auth/dashboard",
         {
           headers: {
             Authorization: `Bearer ${token}`,
